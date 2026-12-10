@@ -1,0 +1,25 @@
+{
+  "request_id": "SC-1001",
+  "role": "student",
+  "request_type": "full_service_request",
+  "severity": 8,
+  "time_sensitivity": 9,
+  "crowd_level": 5,
+  "distance": 6,
+  "eligible": true,
+  "origin": "Main_Gate",
+  "destination": "AI_Lab",
+  "weighted_route": true,
+  "heuristic_available": true,
+  "activities": [
+    "Advising",
+    "Lab_Session",
+    "Project_Meeting"
+  ],
+  "completed_courses": [
+    "ProgrammingFundamentals"
+  ],
+  "enrolled_courses": [
+    "AI"
+  ]
+}

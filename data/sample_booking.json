@@ -1,0 +1,15 @@
+{
+  "request_id": "SC-1004",
+  "role": "instructor",
+  "request_type": "booking_or_scheduling",
+  "eligible": true,
+  "destination": "AI_Lab",
+  "activities": [
+    "Advising",
+    "Lab_Session",
+    "Project_Meeting"
+  ],
+  "teaches_courses": [
+    "AI"
+  ]
+}
